@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toán 8 - Siêu Cấp Hằng Đẳng Thức</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --neo-shadow: 6px 6px 0px 0px rgba(0,0,0,1);
+            --neo-shadow-hover: 2px 2px 0px 0px rgba(0,0,0,1);
+        }
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: #fff9f2;
+            background-image: radial-gradient(#ffe4d1 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        .neo-card {
+            border: 3px solid #000;
+            box-shadow: var(--neo-shadow);
+            transition: all 0.2s ease;
+        }
+        .neo-card:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0px 0px rgba(0,0,0,1);
+        }
+        .neo-btn {
+            border: 3px solid #000;
+            box-shadow: var(--neo-shadow);
+            transition: all 0.1s ease;
+        }
+        .neo-btn:active {
+            transform: translate(4px, 4px);
+            box-shadow: 0px 0px 0px 0px rgba(0,0,0,1);
+        }
+        .math-font {
+            font-family: 'Times New Roman', serif;
+            font-style: italic;
+        }
+        .blob {
+            position: absolute;
+            z-index: -1;
+            filter: blur(40px);
+            opacity: 0.6;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="overflow-x-hidden">
+    <div class="blob w-64 h-64 bg-pink-300 top-10 left-10 rounded-full"></div>
+    <div class="blob w-80 h-80 bg-blue-300 bottom-10 right-10 rounded-full"></div>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
